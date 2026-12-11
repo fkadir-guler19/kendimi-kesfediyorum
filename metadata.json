@@ -1,0 +1,8 @@
+{
+  "name": "Kendimi Keşfediyorum",
+  "description": "6. sınıf öğrencileri ve velileri için ilgi, algılanan beceri ve değer keşif platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
